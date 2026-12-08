@@ -1,0 +1,27 @@
+PRACTICAL 21
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Cross-Browser Testing & Performance Optimization of Event Webpage
+
+Aim / Objective:
+  A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+Learning Outcomes:
+  1. Audit responsive behavior across desktop, tablet, and mobile viewports using DevTools Device Toolbar.
+  2. Reduce payload and HTTP requests by minifying CSS, consolidating stylesheets, and ensuring clean Flexbox wrapping.
+
+Technologies / Tags / Concepts Used:
+  Cross-browser compatibility, Responsive viewport testing, CSS minification, Flexbox flex-wrap, Loading performance optimization
+
+Files in This Folder:
+  Practical_21.html, aim.txt
+
+Result / Summary:
+  The optimized Annual College TechFest 2026 page uses inline minified CSS and flexible wrapping cards for fast loading and consistent cross-browser rendering.

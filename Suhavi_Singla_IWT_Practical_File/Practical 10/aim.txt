@@ -1,0 +1,28 @@
+PRACTICAL 10
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Web Accessibility (a11y) Enhancements for Student Portal
+
+Aim / Objective:
+  Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+Learning Outcomes:
+  1. Add a keyboard-accessible skip-to-main-content link (.skip-link) and visible high-contrast :focus outlines.
+  2. Apply WAI-ARIA landmarks and attributes (aria-label, aria-describedby, aria-required, tabindex="-1").
+  3. Ensure meaningful alt attributes on images and high-contrast color choices for readability.
+
+Technologies / Tags / Concepts Used:
+  Web Accessibility (WCAG), .skip-link, :focus outline, aria-label, aria-describedby, aria-required, tabindex, descriptive alt text
+
+Files in This Folder:
+  Practical_10.html, aim.txt
+
+Result / Summary:
+  The Accessible Chitkara Student Portal integrates skip links, high-contrast focus indicators, descriptive alt text, and ARIA-annotated form inputs.

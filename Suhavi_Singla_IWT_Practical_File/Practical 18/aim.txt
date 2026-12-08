@@ -1,0 +1,27 @@
+PRACTICAL 18
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Web Page Layout Using Bootstrap 5 Grid System and Utility Classes
+
+Aim / Objective:
+  Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+Learning Outcomes:
+  1. Integrate Bootstrap 5.3.3 via CDN and structure a responsive 12-column grid (.container, .row, .col-12, .col-md-4, .col-md-8).
+  2. Style spacing, surfaces, typography, borders, and shadows using Bootstrap utility classes (p-*, mb-*, g-3, bg-*, text-*, rounded, shadow-sm).
+
+Technologies / Tags / Concepts Used:
+  Bootstrap 5 CDN, 12-Column Grid (.container, .row, .col-12, .col-md-4, .col-md-8), Gutter (g-3), Spacing & Color Utility Classes
+
+Files in This Folder:
+  Practical_18.html, aim.txt
+
+Result / Summary:
+  The Bootstrap 5 grid layout rendered a dark hero banner, three equal-width columns (col-md-4), and an asymmetric 8/4 content-sidebar row.

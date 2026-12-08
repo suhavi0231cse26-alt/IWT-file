@@ -1,0 +1,28 @@
+PRACTICAL 8
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  SEO-Friendly Online College Course Webpage with Meta Tags & Favicon
+
+Aim / Objective:
+  Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+Learning Outcomes:
+  1. Configure essential SEO metadata (<meta name="description">, keywords, author, robots) in <head>.
+  2. Attach a custom SVG favicon using <link rel="icon" type="image/svg+xml">.
+  3. Structure content using clean heading hierarchy (<h1>, <h2>) and semantic containers (<header>, <main>, <section>, <article>, <footer>).
+
+Technologies / Tags / Concepts Used:
+  <meta name="description|keywords|author|robots">, <title>, <link rel="icon"> SVG favicon, semantic HTML5, SEO heading hierarchy
+
+Files in This Folder:
+  Practical_8.html, aim.txt
+
+Result / Summary:
+  The online course webpage for 26CSE0106 was implemented with complete SEO meta tags, embedded SVG favicon, semantic structure, and logical heading hierarchy.

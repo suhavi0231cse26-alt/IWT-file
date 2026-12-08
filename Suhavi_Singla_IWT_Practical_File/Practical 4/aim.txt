@@ -1,0 +1,28 @@
+PRACTICAL 4
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Course Information Webpage Using Lists, Nested Lists, Tables, and Links
+
+Aim / Objective:
+  Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Learning Outcomes:
+  1. Create ordered (<ol>), unordered (<ul>), and nested list hierarchies for syllabus modules.
+  2. Build structured tabular data with <table>, <thead>, <tbody>, <tr>, <th>, and <td>.
+  3. Implement internal in-page anchor navigation and external reference hyperlinks with target="_blank".
+
+Technologies / Tags / Concepts Used:
+  <ul>, <ol>, nested lists, <table>, <thead>, <tbody>, <tr>, <th>, <td>, <nav>, internal anchor links (#id), external links
+
+Files in This Folder:
+  Practical_4.html, aim.txt
+
+Result / Summary:
+  The B.E. CSE (1st Semester) course information page displayed internal navigation, nested module lists, course outcomes, breakdown table, and reference links.

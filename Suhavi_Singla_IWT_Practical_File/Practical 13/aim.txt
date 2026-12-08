@@ -1,0 +1,27 @@
+PRACTICAL 13
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Product/Service Card Layout Using CSS Box Model & box-sizing
+
+Aim / Objective:
+  Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+Learning Outcomes:
+  1. Control element dimensions accurately using box-sizing: border-box so padding and borders stay within declared width/height.
+  2. Style service cards with margins, padding, borders, border-radius, and linear-gradient backgrounds.
+
+Technologies / Tags / Concepts Used:
+  CSS Box Model (margin, padding, border, width, height), box-sizing: border-box, linear-gradient background, Flexbox centering
+
+Files in This Folder:
+  Practical_13.html, aim.txt
+
+Result / Summary:
+  Two University IT Services cards (Web Hosting Plan and Cloud Lab Access) were rendered side by side with uniform 240px x 250px box-model dimensions.

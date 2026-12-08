@@ -1,0 +1,27 @@
+PRACTICAL 23
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Website Maintenance, Link Verification, and Standards Audit
+
+Aim / Objective:
+  Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+Learning Outcomes:
+  1. Update stale schedule tables and external reference URLs on a deployed website.
+  2. Verify zero broken links (404s), re-validate HTML5/CSS3 via W3C Validator, and confirm responsive & accessible layout.
+
+Technologies / Tags / Concepts Used:
+  Website Maintenance, Content Updates, Link Checking, W3C Validation, Responsive & Accessibility Verification
+
+Files in This Folder:
+  Practical_23.html, aim.txt
+
+Result / Summary:
+  The Department Website (Updated 2026) reflects refreshed Monday/Wednesday lab schedules, verified external links, and validated markup.

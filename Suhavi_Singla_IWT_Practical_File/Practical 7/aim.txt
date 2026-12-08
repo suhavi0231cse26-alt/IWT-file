@@ -1,0 +1,28 @@
+PRACTICAL 7
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Student Registration Form with HTML5 Client-Side Validation
+
+Aim / Objective:
+  Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+Learning Outcomes:
+  1. Enforce client-side constraints natively without JavaScript using HTML5 validation attributes.
+  2. Validate text lengths (minlength/maxlength), regex patterns (pattern), numeric ranges (min/max), and email format (type="email").
+  3. Provide visual feedback for validation states using CSS :valid and :invalid pseudo-classes.
+
+Technologies / Tags / Concepts Used:
+  required, pattern, minlength, maxlength, min, max, type="email", type="number", :valid, :invalid CSS pseudo-classes
+
+Files in This Folder:
+  Practical_7.html, aim.txt
+
+Result / Summary:
+  The validated student registration form enforces name pattern, 10-digit roll number format, email validation, age bounds (17–25), and password length with live visual borders.

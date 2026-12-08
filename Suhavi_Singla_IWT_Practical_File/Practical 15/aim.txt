@@ -1,0 +1,27 @@
+PRACTICAL 15
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Responsive News Portal Using Viewport Units & Media Queries
+
+Aim / Objective:
+  A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+Learning Outcomes:
+  1. Combine viewport units (vh, vw) and root-relative units (rem) for fluid typography and spacing.
+  2. Adapt multi-column CSS Grid layouts across desktop (3 columns), tablet (<=900px, 2 columns), and mobile (<=600px, 1 column) breakpoints.
+
+Technologies / Tags / Concepts Used:
+  Viewport units (vh, vw), Relative units (rem, fr), CSS Grid, @media (max-width: 900px), @media (max-width: 600px)
+
+Files in This Folder:
+  Practical_15.html, aim.txt
+
+Result / Summary:
+  The Chitkara Campus Chronicle portal adapts seamlessly across desktop, tablet, and mobile viewports using CSS Grid and media query breakpoints.

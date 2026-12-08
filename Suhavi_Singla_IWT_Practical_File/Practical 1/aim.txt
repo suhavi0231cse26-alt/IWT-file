@@ -1,0 +1,28 @@
+PRACTICAL 1
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Client–Server Architecture and HTTP Observation
+
+Aim / Objective:
+  Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+Learning Outcomes:
+  1. Understand how a web browser (client) communicates with a web server using the HTTP request-response cycle.
+  2. Distinguish between HTTP request methods (GET), status codes (200 OK), and MIME Content-Type headers.
+  3. Inspect live HTTP request and response headers in Google Chrome / Microsoft Edge Developer Tools (Network Tab).
+
+Technologies / Tags / Concepts Used:
+  Client-Server Architecture, HTTP GET Request, HTTP 200 OK Response, HTML5 Document, Internal CSS (<style>), <table>, <tr>, <th>, <td>, Developer Tools (Network Tab)
+
+Files in This Folder:
+  Practical_1.html, aim.txt
+
+Result / Summary:
+  The Client–Server Architecture diagram and HTTP Network Observation table were rendered in the browser and verified for HTTP request/response inspection in DevTools.

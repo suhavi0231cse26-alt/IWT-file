@@ -1,0 +1,27 @@
+PRACTICAL 20
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Debugging Alignment, Links, and W3C HTML5/CSS3 Validation
+
+Aim / Objective:
+  A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+Learning Outcomes:
+  1. Inspect box-sizing, flex header alignment, and anchor target IDs (#home, #departments, #contact) using Browser DevTools.
+  2. Fix broken internal navigation links and malformed HTML/CSS syntax to achieve zero W3C validator errors.
+
+Technologies / Tags / Concepts Used:
+  Browser Developer Tools (Elements, Console, Computed Box Model), W3C HTML5 Validator, W3C CSS3 Validator, box-sizing, Anchor target IDs
+
+Files in This Folder:
+  Practical_20.html, aim.txt
+
+Result / Summary:
+  All alignment issues, broken section links, and markup/style errors were resolved and validated cleanly against W3C HTML5 and CSS3 standards.

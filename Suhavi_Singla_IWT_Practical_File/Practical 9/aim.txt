@@ -1,0 +1,28 @@
+PRACTICAL 9
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  College Student Portal Applying Basic UI/UX Design Principles
+
+Aim / Objective:
+  Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate.
+
+Learning Outcomes:
+  1. Design an intuitive two-column card layout using CSS Grid with consistent spacing and visual hierarchy.
+  2. Apply UI/UX affordances such as hover states on links/buttons, clear labels, and placeholder guidance.
+  3. Include distinct status feedback banners (.feedback-success, .feedback-info) for user clarity.
+
+Technologies / Tags / Concepts Used:
+  UI/UX Principles, Visual Hierarchy, CSS Grid (grid-template-columns), Flexbox header, Hover feedback, Alert/Feedback banners
+
+Files in This Folder:
+  Practical_9.html, aim.txt
+
+Result / Summary:
+  The Chitkara Student Portal UI demonstrated clean navigation, balanced two-card dashboard and helpdesk layout, consistent CTA buttons, and status feedback banners.

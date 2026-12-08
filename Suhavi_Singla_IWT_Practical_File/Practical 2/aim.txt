@@ -1,0 +1,29 @@
+PRACTICAL 2
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Personal Profile Webpage Using Basic HTML5 Structure and Text Formatting
+
+Aim / Objective:
+  Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Learning Outcomes:
+  1. Structure a valid HTML5 document using <!DOCTYPE html>, <html>, <head>, <meta>, <title>, and <body>.
+  2. Apply heading hierarchy (<h1>, <h2>, <h3>), paragraphs (<p>), line breaks (<br>), and horizontal rules (<hr>).
+  3. Format text semantically and visually using <b>, <strong>, <i>, <em>, <mark>, <u>, <small>, <sub>, <sup>, <del>, and <ins>.
+  4. Add HTML comments (<!-- ... -->) and external/mailto hyperlinks (<a>).
+
+Technologies / Tags / Concepts Used:
+  <!DOCTYPE html>, <h1>–<h3>, <p>, <br>, <hr>, <b>, <strong>, <i>, <em>, <mark>, <sub>, <sup>, <small>, <u>, <del>, <ins>, <a href>, mailto:, HTML comments
+
+Files in This Folder:
+  Practical_2.html, aim.txt
+
+Result / Summary:
+  A personal profile webpage for Suhavi Singla (Roll No. 2610990231) was built and verified with formatted text sections and working external/email hyperlinks.

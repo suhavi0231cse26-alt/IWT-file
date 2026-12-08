@@ -1,0 +1,28 @@
+PRACTICAL 6
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Online Student Registration Portal Using HTML5 Form Controls
+
+Aim / Objective:
+  A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+Learning Outcomes:
+  1. Construct a complete HTML5 <form> with action and method attributes.
+  2. Combine diverse input controls: text, password, radio buttons, checkboxes, <select>/<option> dropdown, and <textarea>.
+  3. Associate <label for="..."> elements with form controls and add submit/reset buttons.
+
+Technologies / Tags / Concepts Used:
+  <form>, <label>, <input type="text">, <input type="password">, <input type="radio">, <input type="checkbox">, <select>, <option>, <textarea>, <button type="submit|reset">
+
+Files in This Folder:
+  Practical_6.html, aim.txt
+
+Result / Summary:
+  The Chitkara University Student Registration Portal form rendered cleanly with all input controls, dropdown options, checkboxes, textarea, and action buttons.

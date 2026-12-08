@@ -1,0 +1,28 @@
+PRACTICAL 3
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Department Webpage Using Semantic HTML5 Elements
+
+Aim / Objective:
+  Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+Learning Outcomes:
+  1. Replace generic container tags with meaningful HTML5 semantic landmark elements.
+  2. Organize page layout into header, navigation bar, main section with nested article, notices sidebar, and footer.
+  3. Style semantic regions cleanly with Flexbox for side-by-side main content and sidebar presentation.
+
+Technologies / Tags / Concepts Used:
+  <header>, <nav>, <main>, <section>, <article>, <aside>, <footer>, Flexbox layout, section anchor navigation
+
+Files in This Folder:
+  Practical_3.html, aim.txt
+
+Result / Summary:
+  The Department of CSE semantic HTML5 webpage rendered cleanly with distinct header, navigation bar, program article, notices sidebar, and footer.

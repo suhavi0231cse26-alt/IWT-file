@@ -1,0 +1,27 @@
+PRACTICAL 17
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  CSS Transforms, Transitions, and Keyframe Animations
+
+Aim / Objective:
+  Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+Learning Outcomes:
+  1. Create continuous animations using @keyframes (scale pulsing badge and 360-degree rotating spinner).
+  2. Apply smooth interactive hover transitions on cards (translateY) and buttons (scale and background-color).
+
+Technologies / Tags / Concepts Used:
+  CSS transform (scale, translateY, rotate), transition, @keyframes, animation property, :hover interaction
+
+Files in This Folder:
+  Practical_17.html, aim.txt
+
+Result / Summary:
+  The page demonstrated pulsing notice badge, rotating CSS spinner, hover-lifting cards, and smoothly scaling buttons.

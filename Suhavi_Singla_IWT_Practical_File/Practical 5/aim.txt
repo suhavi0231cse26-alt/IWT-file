@@ -1,0 +1,28 @@
+PRACTICAL 5
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  College Event Webpage Incorporating Images, Audio, and Video
+
+Aim / Objective:
+  Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+Learning Outcomes:
+  1. Embed images semantically using <figure>, <img> (with alt, width, height), and <figcaption>.
+  2. Integrate native HTML5 <audio> and <video> players using controls, preload, poster, and multiple <source> fallback formats.
+  3. Provide accessible fallback text for unsupported browsers.
+
+Technologies / Tags / Concepts Used:
+  <figure>, <figcaption>, <img>, SVG data URI, <audio controls preload="metadata">, <video controls poster>, <source>
+
+Files in This Folder:
+  Practical_5.html, aim.txt
+
+Result / Summary:
+  The Chitkara TechFest 2026 event page rendered the banner image with caption, audio player controls, and video player with poster preview.

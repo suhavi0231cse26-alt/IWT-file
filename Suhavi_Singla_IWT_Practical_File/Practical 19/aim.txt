@@ -1,0 +1,27 @@
+PRACTICAL 19
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Student Portal Interface Using Bootstrap Components
+
+Aim / Objective:
+  Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+Learning Outcomes:
+  1. Build a responsive dark navigation bar using .navbar, .navbar-brand, and .navbar-nav.
+  2. Combine Bootstrap .card components (.card-header, .card-body, .card-title) with .btn variants and .form-control/.form-select inputs.
+
+Technologies / Tags / Concepts Used:
+  Bootstrap 5 Navbar, Cards, Buttons (.btn-primary, .btn-outline-secondary, .btn-success), Forms (.form-control, .form-select), Grid (.col-md-7, .col-md-5)
+
+Files in This Folder:
+  Practical_19.html, aim.txt
+
+Result / Summary:
+  The Bootstrap Student Portal displayed a top navbar, enrolled subjects card with action buttons, and a quick leave/query submission card.

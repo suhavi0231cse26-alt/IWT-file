@@ -1,0 +1,27 @@
+PRACTICAL 12
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  CSS Selectors, Specificity, and Inheritance
+
+Aim / Objective:
+  Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+Learning Outcomes:
+  1. Apply element, class (.highlight), ID (#student-banner), attribute (a[target="_blank"]), child (>), and descendant selectors.
+  2. Observe CSS specificity precedence (inline > ID > class > element) and font/color inheritance from body.
+
+Technologies / Tags / Concepts Used:
+  Element selector, Class selector, ID selector, Attribute selector, Child combinator (>), Descendant combinator, CSS Specificity, Inheritance
+
+Files in This Folder:
+  Practical_12.html, aim.txt
+
+Result / Summary:
+  The student profile page verified CSS inheritance and specificity overrides across element, class, ID, attribute, and combinator selectors.

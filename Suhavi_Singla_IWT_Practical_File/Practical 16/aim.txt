@@ -1,0 +1,27 @@
+PRACTICAL 16
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  CSS Pseudo-Classes and Pseudo-Elements (::before & ::after)
+
+Aim / Objective:
+  Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+Learning Outcomes:
+  1. Insert prefix/suffix badges, quotation marks, and status tags via ::before and ::after with the CSS content property.
+  2. Style dynamic states and structural positions using :hover, :first-child, and :nth-child(even).
+
+Technologies / Tags / Concepts Used:
+  ::before, ::after, content property, :hover, :first-child, :nth-child(even)
+
+Files in This Folder:
+  Practical_16.html, aim.txt
+
+Result / Summary:
+  The webpage rendered CSS-injected [CSS] / Demo labels, quote marks, (NEW) notice tag, striped list rows, and hover effects without altering HTML.

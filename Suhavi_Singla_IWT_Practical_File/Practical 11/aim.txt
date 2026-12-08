@@ -1,0 +1,27 @@
+PRACTICAL 11
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Inline, Internal, and External CSS with Typography and Units
+
+Aim / Objective:
+  Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Learning Outcomes:
+  1. Apply and compare the three CSS integration methods: inline style attribute, internal <style> block, and external style.css linked via <link>.
+  2. Use CSS color formats (HEX, RGB), units (px, rem, em, %), and typography properties (font-family, letter-spacing, line-height, text-transform).
+
+Technologies / Tags / Concepts Used:
+  Inline CSS, Internal CSS (<style>), External CSS (<link rel="stylesheet" href="style.css">), HEX/RGB colors, px/rem/em/% units, typography
+
+Files in This Folder:
+  Practical_11.html, aim.txt, style.css
+
+Result / Summary:
+  Practical_11.html linked with style.css successfully rendered three distinct styled sections demonstrating inline, internal, and external CSS rules.

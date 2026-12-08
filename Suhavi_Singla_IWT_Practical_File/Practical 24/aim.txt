@@ -1,0 +1,27 @@
+PRACTICAL 24
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Email       : suhavi0231.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aman Thakur, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Mini Project: Complete Responsive Website Integrating HTML5, CSS3, & Bootstrap 5
+
+Aim / Objective:
+  Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+Learning Outcomes:
+  1. Integrate semantic HTML5, SEO meta tags, custom CSS3 transitions/gradients, and Bootstrap 5 Navbar, Grid, Cards, and Forms.
+  2. Validate markup, test cross-device responsiveness, and prepare the complete mini project for static deployment.
+
+Technologies / Tags / Concepts Used:
+  HTML5 Semantics, SEO Meta Tags, CSS3 Linear Gradient & Hover Transitions, Bootstrap 5 Navbar, Grid, Cards, Responsive Forms, Deployment
+
+Files in This Folder:
+  Practical_24.html, aim.txt
+
+Result / Summary:
+  The Chitkara CSE TechHub mini project successfully integrated all course concepts into a responsive, accessible, validated website.
